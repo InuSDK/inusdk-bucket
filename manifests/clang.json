@@ -836,6 +836,22 @@
         }
       },
       "darwin": {}
+    },
+    "23.1.8": {
+      "windows": {},
+      "linux": {
+        "amd64": {
+          "url": "https://github.com/llvm/llvm-project/releases/download/llvmorg-23.1.8/LLVM-23.1.8-Linux-X64.tar.xz",
+          "checksum": "sha256:086f7f95f2273575072ad9adaabb5336eaa81ea3a9636543c08ef956de4e3d9e",
+          "bin": "bin/clang"
+        },
+        "arm64": {
+          "url": "https://github.com/llvm/llvm-project/releases/download/llvmorg-23.1.8/LLVM-23.1.8-Linux-ARM64.tar.xz",
+          "checksum": "sha256:958455419baa6365f0cf410432cc909787a39a23ad36a94b1feef65fef7f5b2b",
+          "bin": "bin/clang"
+        }
+      },
+      "darwin": {}
     }
   }
 }
